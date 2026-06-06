@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد | حجوزاتي</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">حجوزاتي</div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="booking.html" class="active">حجز موعد</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h2>احجز موعدك الآن</h2>
+        <p style="color:#666; margin-bottom:2rem;">املأ النموذج أدناه وسنتواصل معك لتأكيد الحجز.</p>
+
+        <div class="contact-form-side" style="max-width:700px; margin:0 auto;">
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" required placeholder="أدخل اسمك الكامل">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" required placeholder="07XXXXXXXX">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="service">الخدمة المطلوبة *</label>
+                    <select id="service" required>
+                        <option value="">-- اختر الخدمة --</option>
+                        <option value="استشارة أعمال استراتيجية">استشارة أعمال استراتيجية</option>
+                        <option value="ورشة عمل: أساسيات الويب">ورشة عمل: أساسيات الويب</option>
+                        <option value="فحص وصيانة تقنية شاملة">فحص وصيانة تقنية شاملة</option>
+                        <option value="إدارة الحملات الإعلانية">إدارة الحملات الإعلانية</option>
+                        <option value="استشارات تسويق إلكتروني">استشارات تسويق إلكتروني</option>
+                        <option value="تصميم تطبيقات جوال">تصميم تطبيقات جوال</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">التاريخ *</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">الوقت *</label>
+                        <input type="time" id="time" required min="09:00" max="17:00">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="notes">ملاحظات إضافية</label>
+                    <textarea id="notes" placeholder="أي تفاصيل إضافية تودّ إضافتها..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">تأكيد الحجز</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2026 حجوزاتي | إعداد: عبدالله فراس تركي عباس - شعبة 4</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
